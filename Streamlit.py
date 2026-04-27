@@ -19,9 +19,11 @@ llm = ChatGroq(
     temperature=0.7
 )
 
-# Load JSON
-with open('/Users/ujjwaljain/Desktop/generative ai/Response.json', 'r') as file:
-    RESPONSE_JSON = json.load(file)
+#Load JSON
+# with open('/Users/ujjwaljain/Desktop/generative ai/Response.json', 'r') as file:
+#     RESPONSE_JSON = json.load(file)
+with open('/home/ubuntu/generative_ai/Response.json', 'r') as file:
+    RESPONSE_JSON = json.load(file)    
 
 # Title
 st.title("MCQs Creator Application with LangChain + Groq")
