@@ -21,10 +21,39 @@ llm = ChatGroq(
 
 #Load JSON
 # with open('/Users/ujjwaljain/Desktop/generative ai/Response.json', 'r') as file:
-#     RESPONSE_JSON = json.load(file)
-with open('/home/ubuntu/generative_ai/Response.json', 'r') as file:
-    RESPONSE_JSON = json.load(file)    
-
+#     RESPONSE_JSON = json.load(file)   
+RESPONSE_JSON = {
+  "1": {
+    "mcq": "multiple choice question",
+    "options": {
+      "a": "choice here",
+      "b": "choice here",
+      "c": "choice here",
+      "d": "choice here"
+    },
+    "correct": "correct answer"
+  },
+  "2": {
+    "mcq": "multiple choice question",
+    "options": {
+      "a": "choice here",
+      "b": "choice here",
+      "c": "choice here",
+      "d": "choice here"
+    },
+    "correct": "correct answer"
+  },
+  "3": {
+    "mcq": "multiple choice question",
+    "options": {
+      "a": "choice here",
+      "b": "choice here",
+      "c": "choice here",
+      "d": "choice here"
+    },
+    "correct": "correct answer"
+  }
+}
 # Title
 st.title("MCQs Creator Application with LangChain + Groq")
 
